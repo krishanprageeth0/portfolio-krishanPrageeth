@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Portfolio</title>
+
+
+
+    <link rel="stylesheet" href="Style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@barba/core"></script>
+</head>
+
+<body>
+
+    <!-- Website Preloader -->
+    <div class="preloader">
+        <div class="loader-content">
+            <span style="--i:1;">K</span>
+            <span style="--i:2;">R</span>
+            <span style="--i:3;">I</span>
+            <span style="--i:4;">S</span>
+            <span style="--i:5;">H</span>
+            <span style="--i:6;">A</span>
+            <span style="--i:7;">N</span>
+        </div>
+    </div>
+
+    <!--header design-->
+
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" style="--i:1" class="active">Home</a>
+            <a href="#about" style="--i:2">About</a>
+            <a href="#Services" style="--i:3">Services</a>
+            <a href="#skills" style="--i:4">Portfolio</a>
+            <a href="#Contact" style="--i:5">Contact</a>
+        </nav>
+
+
+    </header>
+
+    <!-- Page Transition Overlay -->
+    <div class="transition-overlay"></div>
+
+    <main data-barba="wrapper">
+        <div data-barba="container" data-barba-namespace="home">
+
+            <!--first page-->
+
+            <section class="home">
+
+                <div class="home-content">
+                    <h3>Hello,It's Me</h3>
+                    <h1>Krishan Prageeth</h1>
+                    <h3>And I'm a <span class="text"></span></h3>
+                    <p>I'm a web designer with extensive experience for over 3 years.
+                        <br>expertise is to create and website design,frontend design,and many more...
+                    </p>
+                    <div class="Home-sci">
+                        <a href="" style="--i:6"><i class='bx bxl-facebook-circle'></i></a>
+                        <a href="" style="--i:7"><i class='bx bxl-instagram'></i></a>
+                        <a href="" style="--i:8"><i class='bx bxl-whatsapp'></i></i></a>
+                        <a href="" style="--i:9"><i class='bx bxl-youtube'></i></a>
+                    </div>
+                    <a href="#" class="btn-box">More About Me</a>
+                    <a href="My CV .pdf" class="btn-box-3">Download CV</a>
+                </div>
+
+                <span class="home-imgHover"></span>
+            </section>
+
+            <!-- 3D Model Section -->
+            <section class="spline-section" id="interactive-3d">
+                <h2 class="sub-title">Interactive <span>3D</span></h2>
+                <div class="spline-container">
+                    <div class="tech-cube-container">
+                        <div class="tech-cube">
+                            <div class="cube-face front"><i class='bx bxl-html5'></i><span>HTML</span></div>
+                            <div class="cube-face back"><i class='bx bxl-css3'></i><span>CSS</span></div>
+                            <div class="cube-face right"><i class='bx bxl-javascript'></i><span>JS</span></div>
+                            <div class="cube-face left"><i class='bx bxl-python'></i><span>Python</span></div>
+                            <div class="cube-face top"><i class='bx bxl-java'></i><span>Java</span></div>
+                            <div class="cube-face bottom"><i class='bx bxl-c-plus-plus'></i><span>C# / C++</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--first page-->
+
+            <section class="about" id="about">
+                <div class="about-img">
+                    <img src="photos/About.jpg.png">
+                </div>
+                <div class="about-text">
+                    <h2>About<span>Me</span></h2>
+                    <h4>Full Stack Developer</h4>
+                    <p>Hello! I'm V.k Krishan Prageeth Kumara, a passionate Full Stack Developer currently<br> enrolled
+                        in a
+                        rigorous program at Saegis Campus.
+                        I am enthusiastic about creating <br> innovative and user-centric web applications that make a
+                        positive
+                        impact.
+                        <br>My journey into the world of software development began with a curiosity-driven
+                        exploration of programming languages and technologies. As I delved deeper,
+                        <br>I discovered my passion for crafting elegant solutions to complex problems.
+                        Through hands-on projects and collaboration with peers,
+                        <br>I've honed my skills in both front-end and back-end development.
+                    </p>
+
+                    <a href="" class="btn-box-4">More About Me</a>
+                </div>
+
+            </section>
+
+            <!--Timeline Section-->
+            <section class="timeline-section" id="timeline">
+                <div class="container">
+                    <h1 class="sub-title">My <span>Journey</span></h1>
+
+                    <div class="timeline">
+                        <!-- Education Item 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2022 - Present</div>
+                            <div class="timeline-content">
+                                <h3>BSc (Hons) in Software Engineering</h3>
+                                <h4>Saegis Campus</h4>
+                                <p>Currently pursuing my degree, focusing on full-stack web development, user interface
+                                    design,
+                                    and modern software architecture principles.</p>
+                            </div>
+                        </div>
+
+                        <!-- Experience Item 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2021 - 2024</div>
+                            <div class="timeline-content">
+                                <h3>Freelance Web Designer</h3>
+                                <h4>Self-Employed</h4>
+                                <p>Designed and developed responsive websites for various clients, specializing in UI/UX
+                                    integration and modern front-end technologies.</p>
+                            </div>
+                        </div>
+
+                        <!-- Experience Item 2 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2019 - 2021</div>
+                            <div class="timeline-content">
+                                <h3>Graphic Designer</h3>
+                                <h4>Design Agency</h4>
+                                <p>Created visual concepts, marketing materials, and brand identities using Adobe
+                                    Creative Suite
+                                    (Photoshop, Illustrator) to communicate ideas that inspire and captivate consumers.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--Second page-->
+
+            <section>
+                <div class="Services" id="Services">
+                    <div class="container">
+                        <h1 class="sub-title">My<span>Services</span></h1>
+                        <div class="Services-list">
+                            <div>
+                                <i class="bx bx-code" style="color: aqua;"></i>
+                                <h2>UI/UX Design</h2>
+                                <p>Hello! I'm Krishan, a passionate UI/UX Design currently
+                                    enrolled in a rigorous program at Saegis campus. I am enthusiastic
+                                    about creating innovative and user-centric web applications that make a positive
+                                    impact.
+                                </p>
+                                <a href="https://www.behance.net/embed/project/218565975?ilo0=1" height="316"
+                                    width="404" allowfullscreen lazyload frameborder="0" allow="clipboard-write"
+                                    refererPolicy="strict-origin-when-cross-origin" class="read">Learn More</a>
+                            </div>
+                            <div>
+                                <i class="bx bx-crop"></i>
+                                <h2>Web Development</h2>
+                                <p>Hello! I'm Krishan, a passionate Web Development currently
+                                    enrolled in a rigorous program at Saegis campus. I am enthusiastic
+                                    about creating innovative and user-centric web applications that make a positive
+                                    impact.
+                                </p>
+                                <a href="" class="read">Learn More</a>
+                            </div>
+                            <div>
+                                <i class="bx bxl-apple" style="color: aqua;"></i>
+                                <h2>Graphic Design</h2>
+                                <p>Hello! I'm Krishan, a passionate Graphic Design currently
+                                    enrolled in a rigorous program at Saegis campus. I am enthusiastic
+                                    about creating innovative and user-centric web applications that make a positive
+                                    impact.
+                                </p>
+                                <a href="https://www.behance.net/gallery/130039935/My-Desighn?fbclid=IwAR0kNfEG6HT7Me0avYT5ghL8M34XCcbbnvjGX34S7v3LZDF9m4HAPg1WBEY"
+                                    class="read">Learn More</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--Third page-->
+            <section id="skills" class="skills">
+                <h1 class="sub-title">My <span>skills</span></h1>
+
+
+                <div class="skills-main">
+                    <div class="skill-left">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-bar">
+                            <div class="info">
+                                <p>Html</p>
+                                <p>72%</p>
+                            </div>
+                            <div class="bar">
+                                <span class="html"></span>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="info">
+                                <p>CSS</p>
+                                <p>40%</p>
+                            </div>
+                            <div class="bar">
+                                <span class="CSS"></span>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="info">
+                                <p>Javascript</p>
+                                <p>20%</p>
+                            </div>
+                            <div class="bar">
+                                <span class="Javascript"></span>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="info">
+                                <p>Java</p>
+                                <p>20%</p>
+                            </div>
+                            <div class="bar">
+                                <span class="Java"></span>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="info">
+                                <p>Python</p>
+                                <p>25%</p>
+                            </div>
+                            <div class="bar">
+                                <span class="Python"></span>
+                            </div>
+                        </div>
+
+                        <div class="skill-bar">
+                            <div class="info">
+                                <p>Figma</p>
+                                <p>65%</p>
+                            </div>
+                            <div class="bar">
+                                <span class="Figma"></span>
+                            </div>
+                        </div>
+
+
+
+
+
+
+                    </div>
+                </div>
+            </section>
+
+
+            <!--fourth page-->
+
+            <section class="portfolio-section" id="portfolio">
+                <div class="main-text" id="project">
+                    <h2>Latest <span>project</span></h2>
+
+                    <div class="portfolio-filters">
+                        <span class="filter-item active" data-filter="all">All</span>
+                        <span class="filter-item" data-filter="web">Web Design</span>
+                        <span class="filter-item" data-filter="graphic">Graphic Design</span>
+                    </div>
+
+                    <div class="portfolio-container">
+                        <div class="portfolio-box" data-category="web">
+                            <img src="photos/portfolio1.jpg" alt="">
+                            <div class="portfolio-layer">
+                                <h4>Web Design</h4>
+                                <p>This is a web design project that showcases my skills in UI/UX and frontend
+                                    development. It
+                                    features a responsive layout and modern aesthetics.</p>
+                                <a href="#" class="portfolio-link" data-tools="HTML, CSS, JavaScript, Figma"><i
+                                        class='bx bx-link-external'></i></a>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-box" data-category="web">
+                            <img src="photos/portfolio2.jpg" alt="">
+                            <div class="portfolio-layer">
+                                <h4>Web Design</h4>
+                                <p>This is a web design project that showcases my skills in UI/UX and frontend
+                                    development. It
+                                    features a responsive layout and modern aesthetics.</p>
+                                <a href="#" class="portfolio-link" data-tools="React.js, Tailwind CSS, Node.js"><i
+                                        class='bx bx-link-external'></i></a>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-box" data-category="graphic">
+                            <img src="photos/portfolio3.jpg" alt="">
+                            <div class="portfolio-layer">
+                                <h4>Graphic Design</h4>
+                                <p>This is a graphic design project that highlights my creativity and visual
+                                    communication
+                                    skills
+                                    through stunning digital illustrations and concepts.</p>
+                                <a href="#" class="portfolio-link"
+                                    data-tools="Adobe Illustrator, Photoshop, Adobe XD"><i
+                                        class='bx bx-link-external'></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+
+
+
+
+
+
+
+
+
+
+            <!--Contact-->
+
+            <section class="Contact" id="Contact">
+                <div class="Contact-text">
+                    <h2>Contact<span>Me</span></h2>
+                    <h4>Let's work Together</h4>
+                    <p>Welcome to my UI/UX design portfolio! With a passion for creating intuitive and visually stunning
+                        digital
+                        experiences,
+                        I thrive on transforming complex concepts into seamless interactions.
+                        My journey in UI/UX design has been fueled by a blend of creativity,
+                        user-centric thinking, and technical expertise. From wireframing to prototyping and user
+                        testing,
+                        I immerse myself in every stage of the design process to ensure </p>
+
+                    <div class="contact-list">
+                        <li><i class='bx bx-send'></i>Krishanprageeth87@gmail.com</li>
+                        <li><i class='bx bx-phone'></i></i>070-137 9291</li>
+                    </div>
+
+                    <div class="contact-icons">
+                        <a href=""><i class='bx bxl-facebook-circle'></i></a>
+                        <a href=""><i class='bx bxl-twitter'></i></a>
+                        <a href=""><i class='bx bxl-instagram'></i></a>
+                        <a
+                            href="https://www.linkedin.com/in/krishan-prageeth-458934275?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i
+                                class='bx bxl-linkedin'></i></i></a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-form">
+                    <form action="https://formspree.io/f/mpqjnanq" method="POST">
+                        <input type="text" name="name" placeholder="Enter your Name" required>
+                        <input type="email" name="email" placeholder="Enter your email" required>
+
+                        <input type="text" name="subject" placeholder="Enter your Subject" required>
+                        <textarea name="message" id="" cols="40" rows="10" placeholder="Enter your Message"
+                            required></textarea>
+                        <input type="submit" value="Submit" class="sent">
+                    </form>
+
+
+                </div>
+            </section>
+            <footer>
+                <div class="last-text">
+                    <p>Copyright &copy Developed with Devnexus</p>
+                </div>
+            </footer>
+            <a href="" class="top"><i class='bx bx-up-arrow-alt'></i></a>
+
+
+
+
+            <!-- Portfolio Modal -->
+            <div class="portfolio-modal" id="portfolioModal">
+                <div class="modal-content">
+                    <span class="close-modal"><i class='bx bx-x'></i></span>
+                    <div class="modal-body">
+                        <img src="" alt="" id="modalImg">
+                        <div class="modal-info">
+                            <h3 id="modalTitle">Project Title</h3>
+                            <p id="modalDesc">Project description goes here...</p>
+                            <div class="modal-tools">
+                                <strong>Technologies:</strong> <span id="modalTools">Tools</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Custom Cursor -->
+            <div class="cursor"></div>
+            <div class="cursor-follower"></div>
+
+        </div> <!-- End barba container -->
+    </main> <!-- End barba wrapper -->
+
+    <script src="Script.js"></script>
+</body>
+
+
+</html>
